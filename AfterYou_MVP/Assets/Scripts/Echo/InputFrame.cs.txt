@@ -1,0 +1,10 @@
+using System;
+
+[Serializable]
+public struct InputFrame
+{
+    public float time;
+    public float moveX;
+    public bool jump;
+    public bool interact;
+}
